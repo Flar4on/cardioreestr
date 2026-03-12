@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>КардиоРеестр — Регистр детей с ВПС</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__inner">
+            <div class="header__logo">
+                <span class="header__icon">&#9829;</span>
+                <span class="header__title">КардиоРеестр</span>
+            </div>
+            <nav class="header__nav">
+                <a href="index.html" class="nav-link active">Главная</a>
+                <a href="registry.html" class="nav-link">Реестр</a>
+                <a href="statistics.html" class="nav-link">Статистика</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="hero">
+            <div class="container">
+                <h1 class="hero__title">Регистр детей с врождёнными пороками сердца</h1>
+                <p class="hero__subtitle">Единая информационная система учёта пациентов от 0 до 18 лет с врождёнными пороками сердца (ВПС)</p>
+                <div class="hero__actions">
+                    <a href="registry.html" class="btn btn--primary">Открыть реестр</a>
+                    <a href="statistics.html" class="btn btn--secondary">Статистика</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dashboard: upcoming visits -->
+        <section class="dashboard-section">
+            <div class="container" id="dashboardSection">
+                <!-- Filled by JS -->
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="container">
+                <h2 class="section-title">Возможности системы</h2>
+                <div class="features__grid">
+                    <div class="feature-card">
+                        <div class="feature-card__icon">&#128203;</div>
+                        <h3 class="feature-card__title">Учёт пациентов</h3>
+                        <p class="feature-card__text">Регистрация и ведение карт пациентов с ВПС, включая диагноз, анамнез и данные о лечении</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card__icon">&#128269;</div>
+                        <h3 class="feature-card__title">Поиск и фильтрация</h3>
+                        <p class="feature-card__text">Быстрый поиск по ФИО, диагнозу, возрасту и другим параметрам</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card__icon">&#128200;</div>
+                        <h3 class="feature-card__title">Статистика</h3>
+                        <p class="feature-card__text">Аналитика по типам пороков, возрастным группам и результатам лечения</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card__icon">&#128274;</div>
+                        <h3 class="feature-card__title">Безопасность</h3>
+                        <p class="feature-card__text">Защита персональных данных пациентов в соответствии с требованиями законодательства</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="info-section">
+            <div class="container">
+                <h2 class="section-title">О врождённых пороках сердца</h2>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h3>Что такое ВПС?</h3>
+                        <p>Врождённые пороки сердца (ВПС) — это группа заболеваний, характеризующихся наличием анатомических дефектов сердца и/или магистральных сосудов, возникающих в результате нарушения их эмбрионального развития.</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>Распространённость</h3>
+                        <p>ВПС встречаются у 8–12 из 1000 живорождённых детей. Это одна из наиболее частых врождённых аномалий развития. Ежегодно в России рождается около 20 000 детей с ВПС.</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>Значение реестра</h3>
+                        <p>Ведение регистра пациентов с ВПС позволяет отслеживать динамику заболеваемости, планировать оказание специализированной помощи и улучшать результаты лечения.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__inner">
+            <p>&copy; 2026 КардиоРеестр — Проектная работа</p>
+            <p class="footer__note">Данные на сайте являются демонстрационными</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

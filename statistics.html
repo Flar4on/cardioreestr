@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Статистика — КардиоРеестр</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__inner">
+            <div class="header__logo">
+                <span class="header__icon">&#9829;</span>
+                <span class="header__title">КардиоРеестр</span>
+            </div>
+            <nav class="header__nav">
+                <a href="index.html" class="nav-link">Главная</a>
+                <a href="registry.html" class="nav-link">Реестр</a>
+                <a href="statistics.html" class="nav-link active">Статистика</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <h1 class="page-title">Статистика реестра</h1>
+
+            <!-- Summary cards -->
+            <div class="stats-summary stats-summary--5">
+                <div class="stat-card">
+                    <div class="stat-card__value" id="totalPatients">0</div>
+                    <div class="stat-card__label">Всего пациентов</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-card__value" id="activePatients">0</div>
+                    <div class="stat-card__label">На учёте</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-card__value stat-card__value--waiting" id="waitingPatients">0</div>
+                    <div class="stat-card__label">Ожидает операции</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-card__value" id="operatedPatients">0</div>
+                    <div class="stat-card__label">Послеоп. наблюдение</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-card__value" id="removedPatients">0</div>
+                    <div class="stat-card__label">Снято с учёта</div>
+                </div>
+            </div>
+
+            <!-- Charts area -->
+            <div class="charts-grid">
+                <div class="chart-card">
+                    <h3 class="chart-card__title">Распределение по диагнозам</h3>
+                    <div class="chart-bars" id="diagnosisChart"></div>
+                </div>
+                <div class="chart-card">
+                    <h3 class="chart-card__title">Распределение по возрастным группам</h3>
+                    <div class="chart-bars" id="ageChart"></div>
+                </div>
+                <div class="chart-card">
+                    <h3 class="chart-card__title">Распределение по полу</h3>
+                    <div class="gender-chart" id="genderChart"></div>
+                </div>
+                <div class="chart-card">
+                    <h3 class="chart-card__title">Статус пациентов</h3>
+                    <div class="chart-bars" id="statusChart"></div>
+                </div>
+            </div>
+
+            <h2 class="page-title" style="margin-top: 40px;">Клиническая статистика</h2>
+
+            <div class="charts-grid">
+                <div class="chart-card">
+                    <h3 class="chart-card__title">Распределение по тяжести порока</h3>
+                    <div class="chart-bars" id="severityChart"></div>
+                </div>
+                <div class="chart-card">
+                    <h3 class="chart-card__title">Функциональный класс (Ross/NYHA)</h3>
+                    <div class="chart-bars" id="fcChart"></div>
+                </div>
+                <div class="chart-card">
+                    <h3 class="chart-card__title">Оперативная активность по годам</h3>
+                    <div class="chart-bars" id="opsChart"></div>
+                </div>
+                <div class="chart-card">
+                    <h3 class="chart-card__title">Результаты операций</h3>
+                    <div class="chart-bars" id="outcomesChart"></div>
+                </div>
+                <div class="chart-card">
+                    <h3 class="chart-card__title">Средний возраст при операции (лет)</h3>
+                    <div class="chart-bars" id="avgAgeChart"></div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__inner">
+            <p>&copy; 2026 КардиоРеестр — Проектная работа</p>
+            <p class="footer__note">Данные на сайте являются демонстрационными</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
